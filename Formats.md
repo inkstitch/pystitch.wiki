@@ -34,23 +34,24 @@
 * Shv - Loads with error. COLOR CHANGE FAIL
 * XXX - Loads with colors.
 
-Weakly Implemented
+## Weakly Implemented
+* Inb - Stitches load. ( No colors )
+* U01 - Stitches load. ( No colors )
+* Emd - Stitches load. ( No colors )
+* Dsb - Stitches load.
+* Dsz - Stitches load.
+* Tbf - Stitches with colors.
 * 10o - Stitches load. Jumps are stitched.
+
+### Probably bugged.
 * 100 - Untested (no files available)
 * Bro - Untested (no files available)
 * Dat - Untested (no files available)
-* Dsb - Stitches load. Never shifts to next color.
-* Dsz - Produces garbage. x = y line.
-* Emd - Stitches load. ( No colors )
 * Exy - Untested (no files available)
 * Fxy - Untested (no files available)
 * Gt - Untested (no files available)
-* Inb - Stitches load. ( No colors )
-* U01 - Stitches load. ( No colors ) ( Might have colors in file )
-* Tbf - Loads with colors.
 
 # Unimplemented Formats
-For some of these. No known embroidery files exist for them. And libembroidery has only a stub. They basically equate to being a rumor.
 
 ## Formats with libembroidery writers
 * Ksm
@@ -89,6 +90,8 @@ For some of these. No known embroidery files exist for them. And libembroidery h
 * Emb much like Art with a different cypher.
 
 ## Weakly understood.
+For some of these. No known embroidery files exist for them. And libembroidery has only a stub. They basically equate to being a rumor.
+
 * Bmc libembroidery has a stub. Files exist.
 * Cnd libembroidery has a stub.
 * Dem  libembroidery has a stub.
