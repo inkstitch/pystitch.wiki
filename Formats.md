@@ -38,10 +38,12 @@
 * Inb - Stitches load. ( No colors )
 * U01 - Stitches load. ( No colors )
 * Emd - Stitches load. ( No colors )
+* Ksm - Stitches load (No colors)
 * Dsb - Stitches load.
 * Dsz - Stitches load.
 * Tbf - Stitches with colors.
 * 10o - Stitches load. Jumps are stitched.
+
 
 ### Probably bugged.
 * 100 - Untested (no files available)
@@ -53,13 +55,12 @@
 
 # Unimplemented Formats
 
-## Formats with libembroidery writers
+## Formats with unimplemented libembroidery writers
 * Ksm
 * Max
 * Pcd
 
 ## Easyish
-* Ksm a lot like EXP, and had the first writer of the bunch.
 * Max is an embroidery format. REader + Writer.
 * Mit is an embroidery format, also, literally just signed 8 bit dx, dy values.
 * New is an embroidery format. Akin to Fxy apparently.
