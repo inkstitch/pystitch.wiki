@@ -15,7 +15,7 @@
 * Svg: Debug vector viewing is fully functional. It might be possible to expand it to mock up sequins.
 * Cvs: Debug export of relevant data.
 
-# Weakly implemented.
+## Weakly implemented.
 (nothing else)
 
 # Readers
