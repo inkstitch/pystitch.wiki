@@ -60,26 +60,31 @@
 * Max
 * Pcd
 
-## Easyish
+## Easyish with files.
+* Stx is apparently an embroidery format, with some mapping.
+* Tap is dst encoded with no header.
+* Zsk
+
+
+## Easyish without files
 * Max is an embroidery format. REader + Writer.
 * Mit is an embroidery format, also, literally just signed 8 bit dx, dy values.
 * New is an embroidery format. Akin to Fxy apparently.
-* Ofm is an embroidery format, apparently read from one of those compound binary things.
 * Sst is similar to all flip bit command header formats.
-* Stx is apparently an embroidery format, with some mapping.
 * T01 is DST encoding with no header.
 * T09 is commandbite flip, x,y, formatting with 0x0C of header.
-* Tap is dst encoded with no header.
 * U00 is very similar to to U01, Apparently has thread data which isn't something U01 knew about, but likely has.
-* Zsk poorly mapped triplet code.
 
-## Moderate
+## Moderate with Files.
 * Pcd is an embroidery format. Reader + Writer.
 * Pcm similar to Pcd.
 * Pcq similar to Pdc.
 * Pcs is a bit hinky.
+
+## Moderate without files
 * Phb is has colors and calls REad Pec Stitches.
 * Phc is same as calls for ReadPecStitches (apparently it has a PEC block)
+* Ofm is an embroidery format, apparently read from one of those compound binary things.
 
 ## Harder implementations
 * Thr is Thredworks file. For embroidery software not embroidery machines. Bunch of floats and fills data.
