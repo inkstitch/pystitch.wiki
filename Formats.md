@@ -47,6 +47,7 @@ Weakly Implemented
 * Gt - Untested (no files available)
 * Inb - Stitches load. ( No colors )
 * U01 - Stitches load. ( No colors ) ( Might have colors in file )
+* Tbf - Loads with colors.
 
 # Unimplemented Formats
 For some of these. No known embroidery files exist for them. And libembroidery has only a stub. They basically equate to being a rumor.
