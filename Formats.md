@@ -26,10 +26,10 @@
 * Jef Fully Implemented, might hit issues reading JEF+ needs testing.
 * Vp3 Fully Implemented, does not read the multi-design files but has hooks for doing so.
 
-# Others
+## Others
 * Pec Fully Implemented. Loads graphics in addition to thread chart and stitches.
 
-# Moderately Implemented
+## Moderately Implemented
 * Sew - Loads with colors.
 * Shv - Loads with error. COLOR CHANGE FAIL
 * XXX - Loads with colors.
@@ -48,7 +48,7 @@ Weakly Implemented
 * Inb - Stitches load. ( No colors )
 * U01 - Stitches load. ( No colors ) ( Might have colors in file )
 
-# Unimplemented
+## Unimplemented
 * Art is a stub. Also, within the compound binary structure the various elements are replacement ciphered and filesize(4 bytes)+zlib(rest of file)
 * Emb much like art, different cypher though.
 * Bmc libembroidery has a stub.
