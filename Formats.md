@@ -109,6 +109,7 @@ For some of these. No known embroidery files exist for them. And libembroidery h
 * Inf is a color-only file.
 * Col is a color-only file.
 * Edr is a color-only file.
+* 00o is a color-only file for .10o format.
 
 ## Non-Embroidery Formats
 * Plt is HPGP plotter formatting.
