@@ -43,15 +43,17 @@
 * Dsz - Stitches load.
 * Tbf - Stitches with colors.
 * 10o - Stitches load. Jumps are stitched.
+* Tap - Just no header DST.
+* E??, Exy - Just dst with no header?
 
 
 ### Probably bugged.
 * 100 - Untested (no files available)
 * Bro - Untested (no files available)
 * Dat - Untested (no files available)
-* Exy - Untested (no files available)
 * Fxy - Untested (no files available)
 * Gt - Untested (no files available)
+* Stx is apparently an embroidery format, with some mapping.
 
 # Unimplemented Formats
 
@@ -61,8 +63,6 @@
 * Pcd
 
 ## Easyish with files.
-* Stx is apparently an embroidery format, with some mapping.
-* Tap is dst encoded with no header.
 * Zsk
 
 
