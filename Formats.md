@@ -35,25 +35,24 @@
 * XXX - Loads with colors.
 
 ## Weakly Implemented
-* Inb - Stitches load. ( No colors )
-* U01 - Stitches load. ( No colors )
-* Emd - Stitches load. ( No colors )
-* Ksm - Stitches load (No colors)
+* Inb - Stitches load.
+* U01 - Stitches load.
+* Emd - Stitches load.
+* Ksm - Stitches load.
 * Dsb - Stitches load.
 * Dsz - Stitches load.
 * Tbf - Stitches with colors.
-* 10o - Stitches load. Jumps are stitched.
-* Tap - Just no header DST.
+* 10o - Stitches load.
+* Tap - Stitches load.
+* 100 - Stitches load.
+* Bro - Stitches load.
+* Stx - Stitches load.
+
+### Disabled because testing was impossible.
 * E??, Exy - Just dst with no header?
-
-
-### Probably bugged.
-* 100 - Untested (no files available)
-* Bro - Untested (no files available)
 * Dat - Untested (no files available)
 * Fxy - Untested (no files available)
 * Gt - Untested (no files available)
-* Stx is apparently an embroidery format, with some mapping.
 
 # Unimplemented Formats
 
@@ -62,16 +61,12 @@
 * Max
 * Pcd
 
-## Easyish with files.
-* Zsk
-
-
-## Easyish without files
+## Easyish, but without test files.
 * Max is an embroidery format. REader + Writer.
 * Mit is an embroidery format, also, literally just signed 8 bit dx, dy values.
 * New is an embroidery format. Akin to Fxy apparently.
 * Sst is similar to all flip bit command header formats.
-* T01 is DST encoding with no header.
+* T01 is DST encoding with no header. (Just rename a .tap file)
 * T09 is commandbite flip, x,y, formatting with 0x0C of header.
 * U00 is very similar to to U01, Apparently has thread data which isn't something U01 knew about, but likely has.
 
@@ -80,6 +75,7 @@
 * Pcm similar to Pcd.
 * Pcq similar to Pdc.
 * Pcs is a bit hinky.
+* Zsk
 
 ## Moderate without files
 * Phb is has colors and calls REad Pec Stitches.
@@ -94,6 +90,7 @@
 ## Uncracked
 * Art libembroidery has a stub. Also, within the compound binary structure the various elements are replacement ciphered and the relevant data has 4 bytes of file size and zlib content the rest of the file.
 * Emb much like Art with a different cypher.
+* .pen, it's also so rare I've only run into one copy and I'm sure Disney and Brother encrypted that stuff, and nobody has it.
 
 ## Weakly understood.
 For some of these. No known embroidery files exist for them. And libembroidery has only a stub. They basically equate to being a rumor.
@@ -114,4 +111,3 @@ For some of these. No known embroidery files exist for them. And libembroidery h
 ## Non-Embroidery Formats
 * Plt is HPGP plotter formatting.
 * Dxf is that interchange format for cad stuff.
-
