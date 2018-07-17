@@ -33,8 +33,6 @@
 * Sew - Loads with colors.
 * Shv - Loads with error. COLOR CHANGE FAIL
 * XXX - Loads with colors.
-
-## Weakly Implemented
 * Inb - Stitches load.
 * U01 - Stitches load.
 * Emd - Stitches load.
@@ -47,12 +45,21 @@
 * 100 - Stitches load.
 * Bro - Stitches load.
 * Stx - Stitches load.
+* Pcd - Stitches load.
+* Pcm - Stitches load.
+* Pcq - Stitches load.
+* Pcs - Stitches load.
+* Phb - Stitches load.
 
 ### Disabled because testing was impossible.
 * E??, Exy - Just dst with no header?
 * Dat - Untested (no files available)
 * Fxy - Untested (no files available)
 * Gt - Untested (no files available)
+* Max - Untested (no files available)
+* Mit - Untested (no files available)
+* New - Untested (no files available)
+* Phc - Untested (no files available)
 
 # Unimplemented Formats
 
@@ -62,24 +69,15 @@
 * Pcd
 
 ## Easyish, but without test files.
-* Max is an embroidery format. REader + Writer.
-* Mit is an embroidery format, also, literally just signed 8 bit dx, dy values.
-* New is an embroidery format. Akin to Fxy apparently.
 * Sst is similar to all flip bit command header formats.
 * T01 is DST encoding with no header. (Just rename a .tap file)
 * T09 is commandbite flip, x,y, formatting with 0x0C of header.
 * U00 is very similar to to U01, Apparently has thread data which isn't something U01 knew about, but likely has.
 
 ## Moderate with Files.
-* Pcd is an embroidery format. Reader + Writer.
-* Pcm similar to Pcd.
-* Pcq similar to Pdc.
-* Pcs is a bit hinky.
 * Zsk
 
 ## Moderate without files
-* Phb is has colors and calls REad Pec Stitches.
-* Phc is same as calls for ReadPecStitches (apparently it has a PEC block)
 * Ofm is an embroidery format, apparently read from one of those compound binary things.
 
 ## Harder implementations
