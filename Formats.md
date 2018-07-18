@@ -50,18 +50,30 @@
 * Pcq - Stitches load.
 * Pcs - Stitches load.
 * Phb - Stitches load.
-
-### Disabled because testing was impossible.
-* E??, Exy - Just dst with no header?
-* Dat - Untested (no files available)
-* Fxy - Untested (no files available)
-* Gt - Untested (no files available)
-* Max - Untested (no files available)
-* Mit - Untested (no files available)
-* New - Untested (no files available)
-* Phc - Untested (no files available)
+* Exy - Stitches load.
+* Dat - Stitches load (both forms of .dat). The reader detects which .dat file it is.
+* Fxy - Stitches load.
+* Gt - Stitches load.
+* Max - Stitches load.
+* Mit - Stitches load.
+* New - Stitches load.
+* Phc - Stitches load.
+* Zxy - Stitches Load. (Libembroidery lacks)
+* Stc - Stitches Load. (Libembroidery lacks)
+* Jpx - Stitches Load. (Libembroidery lacks)
 
 # Unimplemented Formats
+* T01 - Wilcom Tajima, is DST encoding with no header. (Just rename a .tap file)
+* T03 - Wilcom Barudan
+* T04 - Wilcom Zangs
+* T05 - Wilcom ZSK
+* T09 - Wilcom Pfaff
+* PTN - Janome
+* SPX - Pfaff
+* SSP - Garudan
+* SSS Smarteer Sew Style
+* ZHS - Intro is there but haven't figured out the format yet.
+* PLT - Siruba (apparently has the same extension as .plt proper hpgl files but isn't?), or not just checked it's a plt proper plot file. How weird apparently an embroidery machine uses that?
 
 ## Formats with unimplemented libembroidery writers
 * Ksm
@@ -70,8 +82,6 @@
 
 ## Easyish, but without test files.
 * Sst is similar to all flip bit command header formats.
-* T01 is DST encoding with no header. (Just rename a .tap file)
-* T09 is commandbite flip, x,y, formatting with 0x0C of header.
 * U00 is very similar to to U01, Apparently has thread data which isn't something U01 knew about, but likely has.
 
 ## Moderate with Files.
